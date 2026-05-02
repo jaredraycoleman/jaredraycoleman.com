@@ -56,13 +56,13 @@
     .header {
       display: flex;
       align-items: center;
-      gap: 1.25rem;
+      gap: 1.5rem;
       margin: 0 0 0.5rem;
     }
     .avatar {
       flex: 0 0 auto;
-      width: 88px;
-      height: 88px;
+      width: 144px;
+      height: 144px;
       border-radius: 50%;
       object-fit: cover;
       border: 1px solid var(--rule);
@@ -77,9 +77,14 @@
       margin: 0 0 0.5rem;
       line-height: 1.1;
     }
-    @media (max-width: 480px) {
-      .header { gap: 1rem; }
-      .avatar { width: 64px; height: 64px; }
+    @media (max-width: 600px) {
+      .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+      }
+      .avatar { width: 120px; height: 120px; }
     }
     .title {
       color: var(--muted);
@@ -182,7 +187,7 @@
 <body>
   <main>
     <div class="header">
-      <img class="avatar" src="/jared.webp" alt="Jared Coleman" width="88" height="88" />
+      <img class="avatar" src="/jared.webp" alt="Jared Coleman" width="144" height="144" />
       <div class="header-text">
         <h1 class="name">Jared Coleman</h1>
         <p class="title">Assistant Professor of Computer Science, <strong>Loyola Marymount University</strong></p>
@@ -225,7 +230,7 @@
         GitHub
       </a>
       <a class="social" href="https://bsky.app/profile/jared.kubishi.com" aria-label="Bluesky">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.34 4.39c2.78 2.07 5.77 6.27 6.86 8.52 1.1-2.25 4.08-6.45 6.86-8.52 2.01-1.5 5.27-2.66 5.27 1.04 0 .74-.43 6.21-.68 7.1-.87 3.08-4.02 3.87-6.82 3.4 4.9.83 6.14 3.59 3.45 6.36-5.11 5.26-7.34-1.32-7.91-3.01-.1-.31-.15-.46-.16-.34-.01-.12-.06.03-.16.34-.57 1.69-2.8 8.27-7.91 3.01-2.69-2.77-1.45-5.53 3.45-6.36-2.8.47-5.95-.32-6.82-3.4-.25-.89-.68-6.36-.68-7.1 0-3.7 3.26-2.54 5.27-1.04z"/></svg>
+        <svg viewBox="-1.5 0 27 24" fill="currentColor"><path d="M6.34 4.39c2.78 2.07 5.77 6.27 6.86 8.52 1.1-2.25 4.08-6.45 6.86-8.52 2.01-1.5 5.27-2.66 5.27 1.04 0 .74-.43 6.21-.68 7.1-.87 3.08-4.02 3.87-6.82 3.4 4.9.83 6.14 3.59 3.45 6.36-5.11 5.26-7.34-1.32-7.91-3.01-.1-.31-.15-.46-.16-.34-.01-.12-.06.03-.16.34-.57 1.69-2.8 8.27-7.91 3.01-2.69-2.77-1.45-5.53 3.45-6.36-2.8.47-5.95-.32-6.82-3.4-.25-.89-.68-6.36-.68-7.1 0-3.7 3.26-2.54 5.27-1.04z"/></svg>
         Bluesky
       </a>
       <a class="social" href="https://www.linkedin.com/in/jaredraycoleman" aria-label="LinkedIn">
