@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jared Coleman</title>
+  <meta name="description" content="Jared Coleman — Assistant Professor at Loyola Marymount University. Director of the Kubishi Research Group." />
+  <meta property="og:title" content="Jared Coleman" />
+  <meta property="og:description" content="Assistant Professor at Loyola Marymount University. Director of the Kubishi Research Group." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://jaredraycoleman.com/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <meta property="og:image" content="/jared.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --ink: #1a1a1a;
+      --muted: #5a5a5a;
+      --rule: #d9d4c7;
+      --accent: #8b1a1a;
+      --card: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15140f;
+        --ink: #ece8df;
+        --muted: #9c968a;
+        --rule: #2d2a23;
+        --accent: #e07a5f;
+        --card: #1d1c17;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 2rem;
+      flex: 1;
+      width: 100%;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      margin: 0 0 0.5rem;
+    }
+    .avatar {
+      flex: 0 0 auto;
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--rule);
+      background: var(--card);
+    }
+    .header-text { min-width: 0; }
+    .name {
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: clamp(2.25rem, 6vw, 3.25rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 0.5rem;
+      line-height: 1.1;
+    }
+    @media (max-width: 480px) {
+      .header { gap: 1rem; }
+      .avatar { width: 64px; height: 64px; }
+    }
+    .title {
+      color: var(--muted);
+      margin: 0 0 0.25rem;
+      font-size: 1.05rem;
+    }
+    .title strong { color: var(--ink); font-weight: 600; }
+    .bio {
+      color: var(--muted);
+      margin: 1.25rem 0 0;
+      font-size: 1rem;
+      max-width: 56ch;
+    }
+    .rule {
+      border: 0;
+      border-top: 1px solid var(--rule);
+      margin: 2.5rem 0 1.5rem;
+    }
+    .section-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin: 0 0 1rem;
+      font-weight: 600;
+    }
+    .links {
+      display: grid;
+      gap: 0.5rem;
+      margin: 0 0 2rem;
+    }
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+      padding: 0.875rem 1rem;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 500;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .link:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .link .icon {
+      flex: 0 0 20px;
+      width: 20px;
+      height: 20px;
+      color: var(--muted);
+    }
+    .link:hover .icon { color: var(--accent); }
+    .link .label { flex: 1; }
+    .link .meta {
+      font-size: 0.8125rem;
+      color: var(--muted);
+      font-weight: 400;
+    }
+    .link .arrow {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .social {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 0.875rem;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease;
+    }
+    .social:hover { border-color: var(--accent); }
+    .social svg { width: 16px; height: 16px; }
+    footer {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      width: 100%;
+      color: var(--muted);
+      font-size: 0.8125rem;
+      border-top: 1px solid var(--rule);
+    }
+    a.email { color: var(--accent); text-decoration: none; }
+    a.email:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="header">
+      <img class="avatar" src="/jared.webp" alt="Jared Coleman" width="88" height="88" />
+      <div class="header-text">
+        <h1 class="name">Jared Coleman</h1>
+        <p class="title">Assistant Professor of Computer Science, <strong>Loyola Marymount University</strong></p>
+        <p class="title">Director, <strong>Kubishi Research Group</strong></p>
+      </div>
+    </div>
+    <p class="bio">
+      I work on autonomous, decentralized, and intelligent systems &mdash; including
+      distributed computing, cooperative robotics, online algorithms, and applications
+      of large language models to endangered language revitalization.
+    </p>
+
+    <hr class="rule" />
+
+    <p class="section-label">Links</p>
+    <div class="links">
+      <a class="link" href="https://research.kubishi.com/">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <span class="label">Research Group</span>
+        <span class="meta">publications &amp; projects</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link" href="https://github.com/jaredraycoleman/cv/blob/master/cv.pdf">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
+        <span class="label">Curriculum Vitae</span>
+        <span class="meta">PDF</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+      <a class="link" href="mailto:jared.coleman@lmu.edu">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span class="label">jared.coleman@lmu.edu</span>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+    <p class="section-label">Elsewhere</p>
+    <div class="socials">
+      <a class="social" href="https://github.com/jaredraycoleman" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.69-3.87-1.37-3.87-1.37-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.69.08-.69 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.34.95.1-.74.4-1.24.73-1.53-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.49 3.14-1.18 3.14-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5z"/></svg>
+        GitHub
+      </a>
+      <a class="social" href="https://bsky.app/profile/jared.kubishi.com" aria-label="Bluesky">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.34 4.39c2.78 2.07 5.77 6.27 6.86 8.52 1.1-2.25 4.08-6.45 6.86-8.52 2.01-1.5 5.27-2.66 5.27 1.04 0 .74-.43 6.21-.68 7.1-.87 3.08-4.02 3.87-6.82 3.4 4.9.83 6.14 3.59 3.45 6.36-5.11 5.26-7.34-1.32-7.91-3.01-.1-.31-.15-.46-.16-.34-.01-.12-.06.03-.16.34-.57 1.69-2.8 8.27-7.91 3.01-2.69-2.77-1.45-5.53 3.45-6.36-2.8.47-5.95-.32-6.82-3.4-.25-.89-.68-6.36-.68-7.1 0-3.7 3.26-2.54 5.27-1.04z"/></svg>
+        Bluesky
+      </a>
+      <a class="social" href="https://www.linkedin.com/in/jaredraycoleman" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </main>
+  <footer>
+    &copy; <span id="y"></span> Jared Coleman &middot; <a class="email" href="mailto:jared.coleman@lmu.edu">jared.coleman@lmu.edu</a>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
